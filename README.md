@@ -1,5 +1,7 @@
 # ⛓ ChainPC – Decentralized PC Marketplace
 
+> 🌐 **เว็บไซต์ที่ดีพลอยแล้ว (Vercel):** [chainpc-marketplace.vercel.app](https://chainpc-marketplace.vercel.app/)
+
 เว็บซื้อขายคอมพิวเตอร์และอุปกรณ์ IT ที่ใช้ **Smart Contract บน Ethereum Hoodi Testnet** เป็นคนกลาง (Escrow)
 ผู้ซื้อจ่าย ETH ผ่าน **MetaMask** เงินจะถูกล็อกไว้ใน contract จนกว่าผู้ซื้อยืนยันว่าได้รับของ
 
